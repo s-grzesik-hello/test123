@@ -2,15 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Prewencja - Szkolenia BHP i Usługi P.poż | Bezpieczeństwo w Pracy",
-  description: "Profesjonalne szkolenia BHP, usługi przeciwpożarowe i doradztwo w zakresie bezpieczeństwa pracy. Certyfikowani specjaliści, kompleksowa obsługa firm w całej Polsce.",
-  keywords: "BHP, szkolenia BHP, p.poż, bezpieczeństwo pracy, szkolenia przeciwpożarowe, audyt BHP, instrukcja bezpieczeństwa pożarowego",
-  authors: [{ name: "Prewencja" }],
+  title: "Jan Kowalski - Wizytówka",
+  description: "Web Developer & Designer - kontakt i portfolio.",
+  authors: [{ name: "Jan Kowalski" }],
   openGraph: {
-    title: "Prewencja - Szkolenia BHP i Usługi P.poż",
-    description: "Profesjonalne szkolenia BHP i usługi przeciwpożarowe dla firm",
-    url: "https://prewencja.eu",
-    siteName: "Prewencja",
+    title: "Jan Kowalski - Wizytówka",
+    description: "Web Developer & Designer - kontakt i portfolio.",
     locale: "pl_PL",
     type: "website",
   },
